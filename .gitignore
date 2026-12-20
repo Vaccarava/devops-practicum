@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+*.pem
+id_ed25519*
+.env
+*.retry
+.DS_Store
+inventory.terraform.ini
