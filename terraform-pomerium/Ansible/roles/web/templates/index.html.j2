@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps Lab</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 15%;
+        }
+        h1 { color: #38bdf8; font-size: 52px; }
+        p { color: #94a3b8; font-size: 22px; }
+    </style>
+</head>
+<body>
+    <h1>Hello from {{ inventory_hostname }}!</h1>
+    <p>Server group: {{ group_names | join(', ') }}</p>
+    <p>IP address: {{ ansible_host }}</p>
+    <p>Deployed with Ansible</p>
+</body>
+</html>
